@@ -1,0 +1,121 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* 🌌 CLEAN DARK BACKGROUND */
+body {
+  background: #020617; /* solid dark */
+  color: white;
+  overflow-x: hidden;
+  font-family: system-ui, sans-serif;
+}
+
+/* ✨ SUBTLE PURPLE HERO GLOW */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at center,
+    rgba(139, 92, 246, 0.15),
+    transparent 70%
+  );
+  z-index: -1;
+}
+
+/* 🧊 CLEAN CARD (NO HEAVY GLASS) */
+.card {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  border-color: #8b5cf6;
+  transform: translateY(-4px);
+}
+
+/* 🎯 PRIMARY BUTTON (PURPLE GRADIENT) */
+.btn-primary {
+  background: linear-gradient(135deg, #8b5cf6, #6366f1);
+  color: black;
+  border-radius: 10px;
+}
+
+.btn-secondary {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: white;
+}
+
+.card {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.4);
+}
+
+.btn-slider {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+
+/* sliding shine */
+.btn-slider::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.4),
+    transparent
+  );
+  transition: all 0.5s ease;
+}
+
+/* hover effect */
+.btn-slider:hover::before {
+  left: 100%;
+}
+
+/* subtle hover (NO COLOR CHANGE) */
+.btn-slider:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* 🔘 SECONDARY BUTTON */
+.btn-secondary {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: white;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  border-color: #8b5cf6;
+  background: #0f172a;
+}
+
+/* 🧠 TEXT GRADIENT */
+.text-gradient {
+  background: linear-gradient(to right, #a78bfa, #6366f1);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* 📱 RESPONSIVE FIX */
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
